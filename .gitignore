@@ -1,0 +1,10 @@
+.venv
+data
+dados
+__pycache__
+*.pyc
+.ipynb_checkpoints
+.vscode
+*.pdf
+*.log
+
